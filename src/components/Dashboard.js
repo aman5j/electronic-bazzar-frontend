@@ -100,32 +100,32 @@ export default function Dashboard() {
         {
             icon: <CategoryIcon />,
             title: 'Categories',
-            link: '/dashboard/displayallcategory'
+            link: 'dashboard/displayallcategory'
         },
         {
             icon: <StoreIcon />,
             title: 'Brands',
-            link: '/dashboard/displayallbrands'
+            link: 'dashboard/displayallbrands'
         },
         {
             icon: <ShoppingCartIcon />,
             title: 'Products',
-            link: '/dashboard/displayallproducts'
+            link: 'dashboard/displayallproducts'
         },
         {
             icon: <ShoppingCartIcon />,
             title: 'Specification',
-            link: '/dashboard/displayallproductdetails'
+            link: 'dashboard/displayallproductdetails'
         },
         {
             icon: <PanoramaIcon />,
             title: 'Banners',
-            link: '/dashboard/banner'
+            link: 'dashboard/banner'
         },
         {
             icon: <PermMediaIcon />,
             title: 'Category Banners',
-            link: '/dashboard/categorybanner'
+            link: 'dashboard/categorybanner'
 
         }
     ]
@@ -245,16 +245,16 @@ export default function Dashboard() {
                         
                         <Grid item xs={12}>
                      <Routes>
-                        <Route element={<Category/>} path="/category"/>
-                        <Route element={<DisplayAllCategory/>} path="/displayallcategory"/>
-                        <Route element={<Brands/>} path="/brands"/>
-                        <Route element={<Products/>} path="/products"/>
-                        <Route element={<DisplayAllProducts/>} path="/displayallproducts"/>
-                        <Route element={<DisplayAllBrands/>} path="/displayallbrands"/>
-                        <Route element={<ProductDetails/>} path="/productdetails"/>
-                        <Route element={<DisplayAllProductDetails/>} path="/displayallproductdetails"/>
-                        <Route element={<Banner/>} path="/banner"/>
-                        <Route element={<CategoryBanner/>} path="/categorybanner"/>
+                        <Route element={<Category/>} path="category"/>
+                        <Route element={<DisplayAllCategory/>} path="displayallcategory"/>
+                        <Route element={<Brands/>} path="brands"/>
+                        <Route element={<Products/>} path="products"/>
+                        <Route element={<DisplayAllProducts/>} path="displayallproducts"/>
+                        <Route element={<DisplayAllBrands/>} path="displayallbrands"/>
+                        <Route element={<ProductDetails/>} path="productdetails"/>
+                        <Route element={<DisplayAllProductDetails/>} path="displayallproductdetails"/>
+                        <Route element={<Banner/>} path="banner"/>
+                        <Route element={<CategoryBanner/>} path="categorybanner"/>
                     </Routes>       
                         </Grid>
 
