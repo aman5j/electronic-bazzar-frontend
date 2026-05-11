@@ -100,32 +100,32 @@ export default function Dashboard() {
         {
             icon: <CategoryIcon />,
             title: 'Categories',
-            link: '/displayallcategory'
+            link: '/dashboard/displayallcategory'
         },
         {
             icon: <StoreIcon />,
             title: 'Brands',
-            link: '/displayallbrands'
+            link: '/dashboard/displayallbrands'
         },
         {
             icon: <ShoppingCartIcon />,
             title: 'Products',
-            link: '/displayallproducts'
+            link: '/dashboard/displayallproducts'
         },
         {
             icon: <ShoppingCartIcon />,
             title: 'Specification',
-            link: '/displayallproductdetails'
+            link: '/dashboard/displayallproductdetails'
         },
         {
             icon: <PanoramaIcon />,
             title: 'Banners',
-            link: '/banner'
+            link: '/dashboard/banner'
         },
         {
             icon: <PermMediaIcon />,
             title: 'Category Banners',
-            link: '/categorybanner'
+            link: '/dashboard/categorybanner'
 
         }
     ]
